@@ -5,9 +5,5 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
-	
-	<ItemGroup>
-		<ProjectReference Include="..\Tyuiu.KarankevichVI.Task3.V0\Tyuiu.KarankevichVI.Sprint0.Task3.V0.csproj" />
-	</ItemGroup>
 
 </Project>
